@@ -1,0 +1,1 @@
+# Placeholder for Registry Authentication page
