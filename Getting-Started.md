@@ -86,23 +86,65 @@ Note:  Only PGP Key authentication is supposed by APPRPTC regsitry.
 
 Example: data/mntner/BAR-MNT:
 
-    mntner:          BAR-MNT
-    admin-c:         BAR-ADMIN-APPRPTC
-    tech-c:          BAR-TECH-APPRPTC
-    abuse-mailbox:   abuse@bar.org
-    auth:            pgp-fingerprint <pgp-fingerprint>
-    mnt-by:          BAR-MNT
-    source:          APPRPTC
+    mntner:              BAR-MNT
+    admin-c:             BAR-ADMIN-APPRPTC
+    tech-c:              BAR-TECH-APPRPTC
+    abuse-mailbox:       abuse@example.org
+    auth:                pgp-fingerprint <pgp-fingerprint>
+    mnt-by:              BAR-MNT
+    source:              APPRPTC
 
 ### Create role objects
 
 You must create at least an ADMIN and TECH role object.
 
+Role objects are located under `data/role/` and are named `<ORG>-<ADMIN|TECH>-APPRPTC`.
 
+Example: data/role/BAR-ADMIN-APPRPTC
+
+    role:                BAR ADMIN
+    nic-hdl:             BAR-ADMIN-APPRPTC
+    abuse-mailbox:       abuse@example.org
+    org:                 ORG-BAR
+    admin-c:             BAR-ADMIN-APPRPTC
+    mnt-by:              BAR-MNT
+    source:              APPRPTC
+
+Example: data/role/BAR-TECH-APPRPTC
+
+    role:                BAR TECH
+    nic-hdl:             BAR-TECH-APPRPTC
+    abuse-mailbox:       abuse@example.org
+    org:                 ORG-BAR
+    tech-c:              BAR-TECH-APPRPTC
+    mnt-by:              BAR-MNT
+    source:              APPRPTC
 
 ### Create a person object
 
 You will need to create a person object that corresponds to your ADMIN and TECH role objects.
+
+Person objects are located under `data/person/` and are named `<ORG>-<ADMIN|TECH>-APPRPTC`.
+
+Example: data/person/BAR-ADMIN-APPRPTC
+
+    person:               Jim Dixon
+    pgp-fingerprint:      <pgp fingerprint>
+    callsign:             WB6NIL  (example only)
+    e-mail:               jdixon@example.com
+    nic-hdl:              BAR-ADMIN-APPRPTC
+    mnt-by:               BAR-MNT
+    source:               APPRPTC
+
+Example: data/person/BAR-TECH-APPRPTC
+
+    person:               Jim Dixon
+    pgp-fingerprint:      <pgp fingerprint>
+    callsign:             WB6NIL  (example only)
+    e-mail:               jdixon@example.com
+    nic-hdl:              BAR-TECH-APPRPTC
+    mnt-by:               BAR-MNT
+    source:               APPRPTC
 
 ### Create an organisation object
 
