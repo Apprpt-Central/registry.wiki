@@ -1,1 +1,58 @@
-#Placeholder for Getting Started page
+# WIP: 10 Jan 2021:  Note that this wiki article is a work in progress.  Please check back for updates.  Thank you
+
+## Getting Started 
+
+Welcome to the AppRpt Network (ARN) Registry.  This getting started is based up on v1.00 of the schema created by Stacy Olivas (KG7QIN) and which is currently in use.  
+
+This document is meant for ARN operators who wish to use the pending multi-network support features for app_rpt.  While not a requirement, it is generally targeted networks with a dozen or so nodes that wish to assign their own node numbers without conflicts with existing networks.
+
+## Definitions
+
+The following acronyms are used throughout this document:
+
+ARN - AppRpt Network.  Refers to Asterisk based ham radio networks that use the app_rpt application as a node/repeater system.
+
+NP - Network Prefix.   Refers to the "area code" like numbers that are used to link ARNs together.
+
+## Requirements
+
+* you have an ARN setup that supports nodelists or lookups via DNS
+* your network is comprised of at least a dozen or more nodes that you wish to assign your own node numbers to
+* node numbers assigned on your ARN are in the private range (below 2000)
+* your ARN is accessible 24/7 to include the nodelist/DNS lookup mechanisms
+* you know how to us git, pgp and are generally knowledgeable about setting up and running your ARN based network
+
+## Formalities
+
+### Subscribe to the mailing list
+
+This is a requirement.  It allows you to stay up-to-date on best practices, new services, etc.
+
+The mailing list is located at:  TBD 
+
+### Fill in the registry
+You must create several objects in the AppRpt Central registry:
+
+The registry is a git repository, objects are created by forking the repository and creating a local branch, making your changes and then submitting a pull request for review.  There are detailed instructions in the README on how to do this. You may also want to check out the generic [git documentation](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes) and [github guides](https://help.github.com/en/github/using-git) for information how to do this and work with remote repositories.
+
+When submitting your pull request, you mush squash multiple changes into a single commit.  Instructions for how to do this are located in the README.
+
+Remember to add authentication to your mntner object, and sign your commit
+
+The registry includes a number of scripts to help check your request:
+
+<TO DO>
+
+These scripts are run by the registry maintainers against each request.  Please make sure you run these first to check for errors.
+
+You are encouraged to browse through the registry and look at any pull requests to see examples, understand how the process works, and see the types of questions asked by the registry maintainers.
+
+Note: You should not use the github web interface to edit files. Instead edit them locally with your favorite text editor.
+
+
+***
+
+## Example registry object
+
+The following example demonstrates how to create the required objects to setup your ARNs presence in the registry.  Once you have these basic objects you will then be able to request/register an NP.
+
