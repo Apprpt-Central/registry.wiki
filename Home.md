@@ -2,7 +2,7 @@ About the Registry
 
 This repo is intended to be the central repository for the proposed Network Prefixes (NP) to allow multiple app_rpt based networks to be linked together.
 
-A very brief general overview has been created and will be added to this wiki under Getting Started.  It will discuss the basics of how to setup the necessary objects to request a NP.
+A very brief general overview has been created and will be added to this wiki under [[Getting Started]].  It will discuss the basics of how to setup the necessary objects to request a NP.
 
 This wiki shall contain the information on how to utilize this registry if you wish to apply for a NP.  
 
