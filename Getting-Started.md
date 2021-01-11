@@ -58,11 +58,11 @@ Note: You should not use the GitHub web interface to edit files. Instead edit th
 
 ## Example registry object
 
+_Note:  The registry uses organisation instead of organization._
+
 The following example demonstrates how to create the required objects to setup your ARNs presence in the registry.  Once you have these basic objects you will then be able to request/register an NP.
 
-For this example we will be creating objects for an organisations named `BAR`, which is part of an organization called `ORG-BAR`.
-
-_Note:  The registry uses organisation instead of organization._
+For this example we will be creating objects for an organisation named `BAR`, which is part of an organisation called `ORG-BAR`.  (Note:  You will change this as required to a different name to match that of your organisation)
 
 We will create the following objects for BAR:
 * maintainer object.  This is the base registry object that defines authentication so that only you can edit your own objects.
@@ -74,15 +74,35 @@ All objects are simple text file in specific sub-folders with strict formatting 
 
 ### Create a maintainer object
 
+Create a `mntner` object in `data/mntner/` named `BAR-MNT`.  This is the base object for an ARN in the registry and defines the other objects it is responsible for and can maintain.
+
+* We will use `BAR-MNT` as the `mnt-by` handle in all child objects.  Without this we cannot edit our maintainer object.
+
+The auth attribute is used to verify changes to your object.  To find out more about authentication refer to *insert wiki page*.
+
+Note:  Only PGP Key authentication is supposed by APPRPTC regsitry.
+
+*PGP Key: `auth: pgp-fingerprint <pgp-fingerprint>`
+
+Example: data/mntner/BAR-MNT:
+
+    mntner:          BAR-MNT
+    admin-c:         BAR-ADMIN-APPRPTC
+    tech-c:          BAR-TECH-APPRPTC
+    abuse-mailbox:   abuse@bar.org
+    auth:            pgp-fingerprint <pgp-fingerprint>
+    mnt-by:          BAR-MNT
+    source:          APPRPTC
+
 ### Create role objects
 
 You must create at least an ADMIN and TECH role object.
+
+
 
 ### Create a person object
 
 You will need to create a person object that corresponds to your ADMIN and TECH role objects.
 
 ### Create an organisation object
-
-
 
