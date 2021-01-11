@@ -2,7 +2,9 @@
 
 ## Getting Started 
 
-Welcome to the AppRpt Network (ARN) Registry.  This getting started is based up on v1.00 of the schema created by Stacy Olivas (KG7QIN) and which is currently in use.  
+Welcome to the AppRpt Network (ARN) Registry.  
+
+This getting started is based up on v1.00 of the schema created by Stacy Olivas (KG7QIN) and which is currently in use.  
 
 This document is meant for ARN operators who wish to use the pending multi-network support features for app_rpt.  While not a requirement, it is generally targeted networks with a dozen or so nodes that wish to assign their own node numbers without conflicts with existing networks.
 
@@ -10,16 +12,18 @@ This document is meant for ARN operators who wish to use the pending multi-netwo
 
 The following acronyms are used throughout this document:
 
-ARN - AppRpt Network.  Refers to Asterisk based ham radio networks that use the app_rpt application as a node/repeater system.
+`ARN` - AppRpt Network.  Refers to Asterisk based ham radio networks that use the app_rpt application as a node/repeater system.
 
-NP - Network Prefix.   Refers to the "area code" like numbers that are used to link ARNs together.
+`NP` - Network Prefix.   Refers to the "area code" like numbers that are used to link ARNs together.
+
+`APPRPTC` - AppRpt Central.  Registry object name for AppRpt Central registry (this registry)
 
 ## Requirements
 
-* you have an ARN setup that supports nodelists or lookups via DNS
+* you have an ARN setup that supports node lists or lookup via DNS
 * your network is comprised of at least a dozen or more nodes that you wish to assign your own node numbers to
-* node numbers assigned on your ARN are in the private range (below 2000)
-* your ARN is accessible 24/7 to include the nodelist/DNS lookup mechanisms
+* node numbers assigned on your ARN are not in the private range (below 2000)
+* your ARN is accessible 24/7 to include the node list/DNS lookup mechanisms
 * you know how to us git, pgp and are generally knowledgeable about setting up and running your ARN based network
 
 ## Formalities
@@ -37,7 +41,7 @@ The registry is a git repository, objects are created by forking the repository 
 
 When submitting your pull request, you mush squash multiple changes into a single commit.  Instructions for how to do this are located in the README.
 
-Remember to add authentication to your mntner object, and sign your commit
+Remember to add authentication to your `mntner` object, and sign your commit
 
 The registry includes a number of scripts to help check your request:
 
@@ -47,7 +51,7 @@ These scripts are run by the registry maintainers against each request.  Please 
 
 You are encouraged to browse through the registry and look at any pull requests to see examples, understand how the process works, and see the types of questions asked by the registry maintainers.
 
-Note: You should not use the github web interface to edit files. Instead edit them locally with your favorite text editor.
+Note: You should not use the GitHub web interface to edit files. Instead edit them locally with your favorite text editor.
 
 
 ***
@@ -55,4 +59,30 @@ Note: You should not use the github web interface to edit files. Instead edit th
 ## Example registry object
 
 The following example demonstrates how to create the required objects to setup your ARNs presence in the registry.  Once you have these basic objects you will then be able to request/register an NP.
+
+For this example we will be creating objects for an organisations named `BAR`, which is part of an organization called `ORG-BAR`.
+
+_Note:  The registry uses organisation instead of organization._
+
+We will create the following objects for BAR:
+* maintainer object.  This is the base registry object that defines authentication so that only you can edit your own objects.
+* person objects.  These describe people or organisations and provide contact information.
+* role objects.  These are used to link person objects to maintainer, organisations, and other objects making it easier to update the registry.
+* organisation object.  These are used to define organisations in the registry.
+
+All objects are simple text file in specific sub-folders with strict formatting requirements.  The files use spaces and not tables.
+
+### Create a maintainer object
+
+### Create role objects
+
+You must create at least an ADMIN and TECH role object.
+
+### Create a person object
+
+You will need to create a person object that corresponds to your ADMIN and TECH role objects.
+
+### Create an organisation object
+
+
 
