@@ -148,3 +148,16 @@ Example: data/person/BAR-TECH-APPRPTC
 
 ### Create an organisation object
 
+You will need to create an organisation object that ties all of this together.
+
+Organisation objects are located under `data/organisation/` and are named `ORG-<ORG>`.
+
+Example:  data/organisation/ORG-BAR
+
+    org-name:            FooBar
+    descr:               The Example Object Called BAR
+    admin-c:             BAR-ADMIN-APPRPTC
+    tech-c:              BAR-TECH-APPRPTC
+    abuse-c:             BAR-ADMIN-APPRPTC
+    mnt-by:              BAR-MNT
+    source:              APPRPTC
