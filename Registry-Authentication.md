@@ -33,7 +33,7 @@ Use the following `auth` attribute in your `mntner` object:
 
      auth:               PGPKEY-<fprint>
 
-`<fprint` is the last 8 digits from your key fingerprint.
+`<fprint>` is the last 8 digits from your key fingerprint.
 
 Create a `key-cert` object for your public key using `PGPKEY-<fprint>` for the filename.  Browse the registry for examples.
 
