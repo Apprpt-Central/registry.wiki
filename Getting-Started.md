@@ -80,7 +80,7 @@ Create a `mntner` object in `data/mntner/` named `BAR-MNT`.  This is the base ob
 
 The auth attribute is used to verify changes to your object.  To find out more about authentication refer to *insert wiki page*.
 
-Note:  Only PGP Key authentication is supposed by APPRPTC registry.  You can find more about registry authentication in the [https://github.com/Apprpt-Central/registry/wiki/Registry-Authentication](Registry Authentication) wiki page
+Note:  Only PGP Key authentication is supposed by APPRPTC registry.  You can find more about registry authentication in the [Registry Authentication](https://github.com/Apprpt-Central/registry/wiki/Registry-Authentication) wiki page
 
 *PGP Key: `auth: pgp-fingerprint <pgp-fingerprint>`
 
