@@ -35,7 +35,9 @@ Use the following `auth` attribute in your `mntner` object:
 
 `<fprint>` is the last 8 digits from your key fingerprint.
 
-Create a `key-cert` object for your public key using `PGPKEY-<fprint>` for the filename.  Browse the registry for examples.
+
+
+Create a `key-cert` object in `data/key-cert/` for your public key named `PGPKEY-<fprint>`.  Browse the registry for examples.
 
 ## Signing your commits
 
